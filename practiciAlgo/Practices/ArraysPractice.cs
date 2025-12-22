@@ -4,19 +4,8 @@ using System;
 
 namespace practiciAlgo.Practices
 {
-    internal class ArraysPractice : IPractice
+    internal class ArraysPractice() : BasePractice("Работа с массивами")
     {
-        public Practice CreatePractice()
-        {
-            var p = new Practice("Работа с массивами");
-
-            p.AddMethod(Динамический_Массив);
-            p.AddMethod(Перемешанное_Заполнение);
-            p.AddMethod(Двухмерный_Массив_Статистика);
-
-            return p;
-        }
-
         void Динамический_Массив()
         {
             Console.WriteLine("=== Динамическое создание массива ===");

@@ -8,19 +8,8 @@ using System.Threading.Tasks;
 
 namespace practiciAlgo.Practices
 {
-    internal class LoopAlgorithmsPractice: IPractice
+    internal class LoopAlgorithmsPractice() : BasePractice("Программирование цикличных алгоритмов")
     {
-        public Practice CreatePractice()
-        {
-            Practice p = new("Программирование цикличных алгоритмов");
-
-            p.AddMethod(Смена_Регистра);
-            p.AddMethod(Вывод_Чисел);
-            p.AddMethod(Обратный_Порядок_Массива);
-
-            return p;
-        }
-
         void Смена_Регистра()
         {
             Console.Write("Введите базовую строку: ");

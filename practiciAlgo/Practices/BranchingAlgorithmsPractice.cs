@@ -8,17 +8,8 @@ using System.Threading.Tasks;
 
 namespace practiciAlgo.Practices
 {
-    internal class BranchingAlgorithmsPractice : IPractice
+    internal class BranchingAlgorithmsPractice() : BasePractice("Программирование ветвящихся алгоритмов")
     {
-        public Practice CreatePractice()
-        {
-            Practice p = new("Программирование ветвящихся алгоритмов");
-
-            p.AddMethod(Калькулятор);
-
-            return p;
-        }
-
         void Калькулятор()
         {
             Console.WriteLine("=== КАЛЬКУЛЯТОР ===");

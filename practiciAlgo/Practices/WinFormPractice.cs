@@ -9,17 +9,8 @@ using System.Windows.Forms;
 
 namespace practiciAlgo.Practices
 {
-    internal class WinFormPractice: IPractice
+    internal class WinFormPractice() : BasePractice("Работа с WinForms")
     {
-        public Practice CreatePractice()
-        {
-            Practice p = new("Работа с WinForms");
-
-            p.AddMethod(Текстовый_Редактор);
-
-            return p;
-        }
-
         void Текстовый_Редактор()
         {
             Application.EnableVisualStyles();

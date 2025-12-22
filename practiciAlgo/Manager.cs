@@ -17,7 +17,7 @@ namespace practiciAlgo
         {
             var providers = Assembly.GetExecutingAssembly()
                 .GetTypes()
-                .Where(t => typeof(IPractice).IsAssignableFrom(t) && !t.IsInterface && !t.IsAbstract)
+                .Where(t => typeof(IPractice).IsAssignableFrom(t) && t is { IsInterface: false, IsAbstract: false })
                 .Select(t => (IPractice)Activator.CreateInstance(t)!);
 
             foreach (var provider in providers)
@@ -25,12 +25,11 @@ namespace practiciAlgo
                 try
                 {
                     var practice = provider.CreatePractice();
-                    if (practice != null)
-                        Practices.Add(practice);
+                    Practices.Add(practice);
                 }
                 catch (Exception ex)
                 {
-                    Console.WriteLine($"Ошибка при инициализации {provider.GetType().Name}: {ex.Message}");
+                    Console.WriteLine($@"Ошибка при инициализации {provider.GetType().Name}: {ex.Message}");
                 }
             }
         }

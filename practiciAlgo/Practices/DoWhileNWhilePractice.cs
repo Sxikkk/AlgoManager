@@ -8,19 +8,8 @@ using System.Threading.Tasks;
 
 namespace practiciAlgo.Practices
 {
-    internal class DoWhileNWhilePractice : IPractice
+    internal class DoWhileNWhilePractice() : BasePractice("Программирование цикличных алгоритмов (while, do while)")
     {
-        public Practice CreatePractice()
-        {
-            Practice p = new("Программирование цикличных алгоритмов (while, do while)");
-
-            p.AddMethod(Разница_Циклов);
-            p.AddMethod(Последовательность_Степеней_Двойки);
-            p.AddMethod(Ряд_Фибоначчи);
-
-            return p;
-        }
-
         void Разница_Циклов()
         {
             Console.WriteLine("=== Демонстрация различия между while и do-while ===");

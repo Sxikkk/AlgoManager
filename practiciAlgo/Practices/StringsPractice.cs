@@ -8,19 +8,8 @@ using System.Threading.Tasks;
 
 namespace practiciAlgo.Practices
 {
-    internal class StringsPractice: IPractice
+    internal class StringsPractice() : BasePractice("Работа со строками")
     {
-        public Practice CreatePractice()
-        {
-            Practice p = new("Работа со строками");
-
-            p.AddMethod(Разделение_Строки_По_Входным_Данным);
-            p.AddMethod(Количество_Введеного_Символа);
-            p.AddMethod(Шифр_Цезаря);
-
-            return p;
-        }
-
         void Разделение_Строки_По_Входным_Данным()
         {
             string baseString = StringHelpers.ReadValidString("Введите строку для 'сплита': ");

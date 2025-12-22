@@ -16,4 +16,8 @@
     <Content Include="system_file_manager_16954.ico" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Reports\" />
+  </ItemGroup>
+
 </Project>

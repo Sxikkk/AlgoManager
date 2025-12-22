@@ -4,19 +4,8 @@ using System;
 
 namespace practiciAlgo.Practices
 {
-    internal class RecursionPractice : IPractice
+    internal class RecursionPractice() : BasePractice("Программирование рекурсий")
     {
-        public Practice CreatePractice()
-        {
-            var p = new Practice("Программирование рекурсий");
-
-            p.AddMethod(Факториал);
-            p.AddMethod(Ряд_Фибоначчи);
-            p.AddMethod(Максимум_в_массиве);
-
-            return p;
-        }
-
         void Факториал()
         {
             Console.WriteLine("=== Вычисление факториала (рекурсивно) ===");

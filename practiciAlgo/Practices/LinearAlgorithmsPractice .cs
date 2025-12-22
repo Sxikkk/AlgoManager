@@ -8,19 +8,8 @@ using System.Threading.Tasks;
 
 namespace practiciAlgo.Practices
 {
-    internal class LinearAlgorithmsPractice: IPractice
+    internal class LinearAlgorithmsPractice() : BasePractice("Программирование линейных алгоритмов")
     {
-        public Practice CreatePractice()
-        {
-            Practice p = new("Программирование линейных алгоритмов");
-
-            p.AddMethod(Перевод_Из_Двоичной_В_Десятичную);
-            p.AddMethod(Перевод_Из_Десятичной_В_Двоичную);
-            p.AddMethod(Вычисление_Времени_Доставки);
-
-            return p;
-        }
-
         void Перевод_Из_Двоичной_В_Десятичную()
         {
             Console.Write("Введите двоичное число (до 8 бит): ");
