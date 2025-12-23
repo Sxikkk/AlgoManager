@@ -1,0 +1,13 @@
+﻿<Window
+    x:Class="practiciAlgo.Windows.UserManager.windows.AdminControl"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:windows="clr-namespace:practiciAlgo.Windows.UserManager.windows"
+    Title="AdminWindow" Width="800" Height="400">
+
+    <Grid>
+        <TextBlock Text="Администратор"/>
+        <windows:BaseUserControl CurrentUser="{Binding}" />
+    </Grid>
+
+</Window>

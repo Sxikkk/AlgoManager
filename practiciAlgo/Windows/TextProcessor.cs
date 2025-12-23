@@ -17,7 +17,6 @@ namespace practiciAlgo.Windows
         {
             textBox1.Clear();
 
-            // Путь к тестовому файлу (относительно bin\Debug)
             openFileDialog1.FileName = @"data\Text2.txt";
             openFileDialog1.Filter = "Текстовые файлы (*.txt)|*.txt|Все файлы (*.*)|*.*";
             saveFileDialog1.Filter = "Текстовые файлы (*.txt)|*.txt|Все файлы (*.*)|*.*";

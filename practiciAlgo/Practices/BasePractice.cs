@@ -7,7 +7,7 @@ using practiciAlgo.Interfaces;
 
 namespace practiciAlgo.Practices;
 
-internal abstract class BasePractice(string practiceName) : IPractice
+public abstract class BasePractice(string practiceName) : IPractice
 {
     private readonly string _practiceName = practiceName ?? throw new ArgumentNullException(nameof(practiceName));
     private static readonly string ReportsFolder = @"C:\work\AlgoManager\practiciAlgo\Reports";

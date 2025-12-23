@@ -1,0 +1,17 @@
+﻿<UserControl x:Class="practiciAlgo.Windows.UserManager.windows.BaseUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:practiciAlgo.Windows.UserManager.windows"
+             xmlns:forms="clr-namespace:System.Windows.Forms;assembly=System.Windows.Forms"
+             mc:Ignorable="d">
+    <Grid>
+        <StackPanel Margin="20" Width="200" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="{Binding CurrentUser.Name, RelativeSource={RelativeSource AncestorType=UserControl}}" />
+            <TextBlock Text="{Binding CurrentUser.Login, RelativeSource={RelativeSource AncestorType=UserControl}}" />
+            <TextBlock Text="{Binding CurrentUser.Password, RelativeSource={RelativeSource AncestorType=UserControl}}" />
+            <Button Content="Выйти" Margin="0,20,0,0" Click="Logout_Click"/>
+        </StackPanel>
+    </Grid>
+</UserControl>
